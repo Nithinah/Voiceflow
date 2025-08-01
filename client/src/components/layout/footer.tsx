@@ -80,18 +80,34 @@ export default function Footer() {
             </motion.div>
           </motion.div>
 
-          {/* Features */}
+          {/* Navigation */}
           <motion.div variants={itemVariants}>
-            <h3 className="text-xl font-bold text-white mb-8">Features</h3>
+            <h3 className="text-xl font-bold text-white mb-8">Navigation</h3>
             <div className="space-y-4">
-              {["Campaign Management", "A/B Testing", "Analytics", "Integrations", "Voice Technology", "AI Insights"].map((feature) => (
+              <Link href="/about">
+                <motion.span 
+                  className="block text-gray-300 hover:text-primary transition-colors duration-200 cursor-pointer"
+                  whileHover={{ x: 5 }}
+                >
+                  About
+                </motion.span>
+              </Link>
+              <Link href="/contact">
+                <motion.span 
+                  className="block text-gray-300 hover:text-primary transition-colors duration-200 cursor-pointer"
+                  whileHover={{ x: 5 }}
+                >
+                  Contact Us
+                </motion.span>
+              </Link>
+              {["Features", "Pricing", "Resources"].map((link) => (
                 <motion.a
-                  key={feature}
+                  key={link}
                   href="#"
                   className="block text-gray-300 hover:text-primary transition-colors duration-200 cursor-pointer"
                   whileHover={{ x: 5 }}
                 >
-                  {feature}
+                  {link}
                 </motion.a>
               ))}
             </div>

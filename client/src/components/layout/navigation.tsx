@@ -16,7 +16,6 @@ export default function Navigation() {
   };
 
   const navItems = [
-    { path: "/", label: "Home" },
     { path: "/about", label: "About" },
     { path: "/contact", label: "Contact Us" },
   ];
